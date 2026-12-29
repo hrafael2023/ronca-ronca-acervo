@@ -199,7 +199,8 @@
  },
  "ryuichi sakamoto|the sacred koran (trilha the sheltering sky)": {
   "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/ShelteringSkySoundtrack.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-  "em": "2026-12-29T01:13:08.490Z"
+  "em": "2026-12-29T01:13:08.490Z",
+  "erro": "HTTP Error 429: Too Many Requests (015d12c)"
  },
  "sebastião tapajós & pedro dos santos|estudo n1": {
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b2/b9/8d/b2b98d09-4bd9-3586-164e-fcf00ee06dcf/196925668972.jpg/1000x1000bb.jpg",
